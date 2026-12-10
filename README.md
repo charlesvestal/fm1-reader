@@ -61,6 +61,20 @@ Firmwares with support:
 - [Guru-600](https://guru-600.com) 1.2+
 - [DUELL](https://oscillr.github.io/DUELL/) 1.3.1+
 - [FMav-1](https://github.com/wootr0p/fmav1) 0.6+
+- [CHOPPAH](https://choppah.app/)
+- [ECHOFIELD](https://philip-bos.github.io/echofield-fm1/)
+- [MVANE YARD](https://enkerli.github.io/mvane-yard/)
+- [SY1](https://fenderberg.github.io/fm1-sy1/)
+- [FM-KICK](https://github.com/davidamomusic/fm-kick)
+- swtdr34mz-afk's firmwares: [INSERT_COIN](https://swtdr34mz-afk.github.io/INSERT_COIN/),
+  [PROBLEM-6](https://swtdr34mz-afk.github.io/PROBLEM-6/), [GRAIN_PIANO](https://github.com/swtdr34mz-afk/GRAIN_PIANO),
+  [RAND](https://github.com/swtdr34mz-afk/RAND), [STRANGER_SYNTH](https://github.com/swtdr34mz-afk/STRANGER_SYNTH),
+  [BA-55](https://github.com/swtdr34mz-afk/BA-55), [COLLAPSE](https://github.com/swtdr34mz-afk/COLLAPSE),
+  [OFFWORLD](https://github.com/swtdr34mz-afk/OFFWORLD), [FIKH-S](https://github.com/swtdr34mz-afk/FIKH-S),
+  [MONSUN](https://github.com/swtdr34mz-afk/MONSUN), [GARGOYLE](https://github.com/swtdr34mz-afk/GARGOYLE) and
+  [SIX_MACHINES](https://github.com/swtdr34mz-afk/SIX_MACHINES)
+- [ashtonwallen's FM-1 firmwares](https://github.com/ashtonwallen/fm1-firmware): Felt Piano, Jazz Trio, City Pop,
+  Gamelan, Tavern, Monastery and the rest of the collection
 
 These read the screen, but with only the common words, not their own:
 [OG Synth](https://ogsynth.cc), [MODELAR](https://github.com/hirakos999/MODELAR) and [Emerald-YM](https://github.com/CaspiusLabs/Emerald-YM).
