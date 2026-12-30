@@ -64,6 +64,8 @@ Firmwares with support:
 - [CHOPPAH](https://choppah.app/)
 - [ECHOFIELD](https://philip-bos.github.io/echofield-fm1/)
 - [MVANE YARD](https://enkerli.github.io/mvane-yard/)
+- [Coracle](https://slicetwo.github.io/Coracle/) 1.0.4+
+- [L/RRY](https://oscillr.github.io/LRRY/) 0.2.0 beta+
 - [SY1](https://fenderberg.github.io/fm1-sy1/)
 - [FM-KICK](https://github.com/davidamomusic/fm-kick)
 - swtdr34mz-afk's firmwares: [INSERT_COIN](https://swtdr34mz-afk.github.io/INSERT_COIN/),
